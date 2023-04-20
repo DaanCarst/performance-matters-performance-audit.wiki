@@ -42,7 +42,7 @@ CLS meet dat als je op de website zit sommige elementen bewegen. Lego scoort hie
 * Geef images een vaste breedte en groote.
 * Ontwijk groote layout shifts.
 
-** Speed Index (SI)
+### Speed Index (SI)
 
 De SI meet hoelang het duurt voordat de gebruiker dingen te zien krijgt op de website. Bij lego duurt dit ongeveer 7.1 seconde. 
 
