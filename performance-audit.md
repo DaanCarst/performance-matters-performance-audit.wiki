@@ -30,7 +30,7 @@ FCP meet de tijd van het moment dat de pagina begint met laden tot het moment da
 
 ### Hoe kan FCP beter?
 
-* gebruik <link rel=preload> dit zorgt ervoor dat er een prio word gezet op bepaalde dingen die nu later worden geladen.
+* gebruik ```html <link rel=preload> ``` dit zorgt ervoor dat er een prio word gezet op bepaalde dingen die nu later worden geladen.
 * probeer de lengte van chains te verminderen, de downloadgrootte van bronnen te verkleinen of het downloaden van onnodige bronnen uit te stellen om het laden van pagina's te verbeteren.
 
 ### Cumulative Layout Shift (CLS)
